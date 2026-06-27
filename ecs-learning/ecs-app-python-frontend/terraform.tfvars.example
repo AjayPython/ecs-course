@@ -1,0 +1,6 @@
+# Replace values from ecs-app-controller outputs
+
+ecs_task_security_group_id = "sg-xxxxxxxxxxxxxxxxx"
+target_group_arn          = "arn:aws:elasticloadbalancing:ap-south-1:ACCOUNT_ID:targetgroup/ecs-python-frontend-tg/xxxxxxxxxxxxxxxx"
+
+docker_image = "ACCOUNT_ID.dkr.ecr.ap-south-1.amazonaws.com/python-ui:latest"
